@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Hồ sơ cá nhân của tôi - Star Rail Style</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <video autoplay muted loop id="myVideo">
+        <source src="bg-video.mp4" type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ video HTML5.
+        </video>
+        <header class="navbar">
+            <div class="logo">My Portfolio</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#about">Giới thiệu</a></li>
+                    <li><a href="#skills">Kỹ năng</a></li>
+                    <li><a href="#projects">Dự án</a></li>
+                    <li><a href="#contact">Liên hệ</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <span class="hero-subtitle">TRAILBLAZER / DEVELOPER</span>
+                    <h1>Đoàn Ngọc Mạnh</h1> <p>Khám phá hành trình và các dự án của tôi trong vũ trụ lập trình.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn">Xem Dự án</a>
+                        <a href="#contact" class="btn btn-outline">Liên hệ</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-glow"></div> <img src="avatar.JPG" alt="Avatar" class="main-avatar">
+                </div>
+               </div>
+           </section>
+
+        <div class="main-content">
+            <section id="about" class="section-card">
+                <h2>Giới thiệu bản thân</h2>
+                <p>Tôi là một nhà phát triển Java đầy nhiệt huyết với kinh nghiệm xây dựng các ứng dụng web mạnh mẽ. Với sự quan tâm sâu sắc đến công nghệ và thiết kế, tôi luôn tìm kiếm những thách thức mới để nâng cao kỹ năng của mình.</p>
+                <p>Sẵn sàng khám phá những vì sao trong thế giới code!</p>
+            </section>
+
+            <section id="skills" class="section-card">
+                <h2>Kỹ năng</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">Java (Spring Boot, JSP/Servlet)</div>
+                    <div class="skill-item">HTML5, CSS3, JavaScript</div>
+                    <div class="skill-item">Database (MySQL, PostgreSQL)</div>
+                    <div class="skill-item">Cloud Platforms (AWS, Azure - cơ bản)</div>
+                    <div class="skill-item">Version Control (Git)</div>
+                    <div class="skill-item">Front-end Frameworks (React - cơ bản)</div>
+                </div>
+            </section>
+
+            <section id="projects" class="section-card">
+                <h2>Dự án của tôi</h2>
+                <div class="project-grid">
+                    <div class="project-item">
+                        <h3>Dự án E-commerce</h3>
+                        <p>Một trang web thương mại điện tử hoàn chỉnh với giỏ hàng và thanh toán.</p>
+                        <a href="#" class="btn-small">Xem chi tiết</a>
+                    </div>
+                    <div class="project-item">
+                        <h3>Ứng dụng Chat thời gian thực</h3>
+                        <p>Sử dụng WebSocket để tạo ứng dụng trò chuyện trực tuyến.</p>
+                        <a href="#" class="btn-small">Xem chi tiết</a>
+                    </div>
+                    <div class="project-item">
+                        <h3>Hệ thống Quản lý Thư viện</h3>
+                        <p>Ứng dụng quản lý sách, thành viên và mượn trả.</p>
+                        <a href="#" class="btn-small">Xem chi tiết</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section-card">
+                <h2>Liên hệ</h2>
+                <form action="ContactServlet" method="POST" class="contact-form">
+                    <label for="name">Họ tên:</label>
+                    <input type="text" id="name" name="name" placeholder="Tên của bạn..." required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Email của bạn..." required>
+
+                    <label for="message">Tin nhắn:</label>
+                    <textarea id="message" name="message" placeholder="Tin nhắn của bạn..." rows="5" required></textarea>
+                    
+                    <button type="submit" class="btn">Gửi tin nhắn</button>
+                </form>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2023 My Portfolio. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

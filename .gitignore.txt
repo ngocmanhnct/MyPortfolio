@@ -1,0 +1,18 @@
+# NetBeans specific
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Maven specific
+target/
+*.log
+
+# Java class files
+*.class
+
+# OS specific
+.DS_Store
+Thumbs.db
